@@ -661,8 +661,8 @@ packages:
     resolution: {integrity: sha512-K8M2b2ixqOiF5B+qYJIWIznFtvbD8biX2mj31pXmXAaTRUUd2x6anAFZk4GVGXz7sX9tOkx+z6TaQc/paeVCeg==}
     engines: {node: ^22.16.0 || >=24.0.0}
 
-  '@es-joy/jsdoccomment@1.2.13':
-    resolution: {integrity: sha512-5wMja1UDaHCqdUTmHL0lkubv5EckS78v3ECwqqI3jE86Erc25IU1CoxdabPvNbog2kzNFdZp7c8sGHocs/ImCQ==}
+  '@es-joy/jsdoccomment@1.2.14':
+    resolution: {integrity: sha512-xgrHwTWw44XS2vGr8ED2JIebSm+F7L8xeWwN4q1x4OgA5yJSoIkzyg/fg1dJfYEn3cnDtBUgd0sS8YITegsBFA==}
     engines: {node: ^22.22.2 || >=24.15.0}
 
   '@es-joy/resolve.exports@1.2.0':
@@ -1937,8 +1937,8 @@ packages:
     resolution: {integrity: sha512-D7h4TDhpp2hHeyE5bfpec1YezXbIV5+ZxCvfwxoSdv9pQsWLTAWB2cwVvoeht2JxGpik1uTG2mociHxevN9Cfw==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
 
-  bingo@0.18.0:
-    resolution: {integrity: sha512-/gBz+ksYS09dWr6a9+fFHYut3gtPscMfB6NBBtjv8MuG684oCo4H/dVAAUlPyih7Kam7fdj3VPHgu8WVT3y/5w==}
+  bingo@0.18.1:
+    resolution: {integrity: sha512-pV3k7d1Kx3Km0DeaL9FFcFr/jHrqzqSMqN2A7lpWsYbpxItrOo6RecGNYR2RgEcXiBkzYO10L1uBBSkvONuURw==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
     hasBin: true
     peerDependencies:
@@ -3126,8 +3126,8 @@ packages:
   make-synchronized@0.8.0:
     resolution: {integrity: sha512-DZu4lwc0ffoFz581BSQa/BJl+1ZqIkoRQ+VejMlH0VrP4E86StAODnZujZ4sepumQj8rcP7wUnUBGM8Gu+zKUA==}
 
-  markdown-it@15.1.1:
-    resolution: {integrity: sha512-WFl3qzM6UE+l16RsKrMG36JkOZKNiKWqnhDvw5ImDyMyqsxYET5IZa8sl1q2I3kal99j+9MKi8xmvIaQ4DG2xg==}
+  markdown-it@15.2.1:
+    resolution: {integrity: sha512-PCYTS+RkUhupN3irJZ6xM2abuE0cBdG+Ppyxf+UTOd6t5m4zCS+iBcy2tkOSPmSxcpYRR7VvdIKP1HIf23GbrQ==}
     hasBin: true
 
   markdown-table@3.1.0:
@@ -4801,7 +4801,7 @@ snapshots:
     dependencies:
       '@es-joy/estraverse': 7.1.1
       '@es-joy/esutils': 3.0.0
-      '@es-joy/jsdoccomment': 1.2.13
+      '@es-joy/jsdoccomment': 1.2.14
       '@types/estree': 1.0.11
       esprima: 4.0.1
       optionator: 0.9.4
@@ -4814,7 +4814,7 @@ snapshots:
     dependencies:
       '@types/estree': 1.0.11
 
-  '@es-joy/jsdoccomment@1.2.13':
+  '@es-joy/jsdoccomment@1.2.14':
     dependencies:
       '@types/estree': 1.0.11
       '@typescript-eslint/types': 8.75.0
@@ -5038,11 +5038,11 @@ snapshots:
   '@mdit-vue/shared@4.0.0':
     dependencies:
       '@mdit-vue/types': 4.0.0
-      markdown-it: 15.1.1
+      markdown-it: 15.2.1
 
   '@mdit-vue/types@4.0.0':
     dependencies:
-      markdown-it: 15.1.1
+      markdown-it: 15.2.1
 
   '@napi-rs/wasm-runtime@1.2.6(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@2.0.0-beta.2)':
     dependencies:
@@ -5847,9 +5847,9 @@ snapshots:
     dependencies:
       '@octokit/types': 18.0.0
 
-  bingo-stratum@0.12.3(bingo-fs@0.9.0)(bingo-systems@0.10.2)(bingo@0.18.0)(zod@4.6.7):
+  bingo-stratum@0.12.3(bingo-fs@0.9.0)(bingo-systems@0.10.2)(bingo@0.18.1)(zod@4.6.7):
     dependencies:
-      bingo: 0.18.0
+      bingo: 0.18.1
       bingo-fs: 0.9.0
       bingo-systems: 0.10.2
       cached-factory: 0.3.0
@@ -5865,7 +5865,7 @@ snapshots:
       get-github-auth-token: 0.2.1
       octokit: 5.0.5
 
-  bingo@0.18.0:
+  bingo@0.18.1:
     dependencies:
       '@clack/prompts': 1.9.0
       all-properties-lazy: 0.1.1
@@ -6077,9 +6077,9 @@ snapshots:
       '@prettier/sync': 0.6.1(prettier@3.10.1)
       '@typescript-eslint/typescript-estree': 8.75.0(typescript@5.9.3)
       all-contributors-types: 0.1.0
-      bingo: 0.18.0
+      bingo: 0.18.1
       bingo-fs: 0.9.0
-      bingo-stratum: 0.12.3(bingo-fs@0.9.0)(bingo-systems@0.10.2)(bingo@0.18.0)(zod@4.6.7)
+      bingo-stratum: 0.12.3(bingo-fs@0.9.0)(bingo-systems@0.10.2)(bingo@0.18.1)(zod@4.6.7)
       cached-factory: 0.3.0
       cspell-populate-words: 0.3.1
       execa: 10.2.1
@@ -6087,9 +6087,9 @@ snapshots:
       github-default-labels: 0.1.2
       html-to-text: 10.0.1
       image-size: 2.2.0
-      input-from-file: 0.10.0(bingo@0.18.0)
-      input-from-file-json: 0.9.0(bingo@0.18.0)
-      input-from-script: 0.10.0(bingo@0.18.0)
+      input-from-file: 0.10.0(bingo@0.18.1)
+      input-from-file-json: 0.9.0(bingo@0.18.1)
+      input-from-script: 0.10.0(bingo@0.18.1)
       js-yaml: 5.5.0
       json5: 2.2.3
       lazy-value: 3.0.0
@@ -6459,7 +6459,7 @@ snapshots:
   eslint-plugin-jsdoc@65.8.0(eslint@10.17.0(jiti@2.7.0))(typescript@5.9.3):
     dependencies:
       '@es-joy/escodegen': 5.0.1
-      '@es-joy/jsdoccomment': 1.2.13
+      '@es-joy/jsdoccomment': 1.2.14
       '@es-joy/resolve.exports': 1.2.0
       '@typescript-eslint/utils': 8.75.0(eslint@10.17.0(jiti@2.7.0))(typescript@5.9.3)
       are-docs-informative: 0.1.2
@@ -6947,20 +6947,20 @@ snapshots:
 
   ini@6.0.0: {}
 
-  input-from-file-json@0.9.0(bingo@0.18.0):
+  input-from-file-json@0.9.0(bingo@0.18.1):
     dependencies:
-      bingo: 0.18.0
-      input-from-file: 0.10.0(bingo@0.18.0)
+      bingo: 0.18.1
+      input-from-file: 0.10.0(bingo@0.18.1)
       zod: 4.6.7
 
-  input-from-file@0.10.0(bingo@0.18.0):
+  input-from-file@0.10.0(bingo@0.18.1):
     dependencies:
-      bingo: 0.18.0
+      bingo: 0.18.1
       zod: 4.6.7
 
-  input-from-script@0.10.0(bingo@0.18.0):
+  input-from-script@0.10.0(bingo@0.18.1):
     dependencies:
-      bingo: 0.18.0
+      bingo: 0.18.1
       zod: 4.6.7
 
   ip-address@10.7.7: {}
@@ -7172,7 +7172,7 @@ snapshots:
 
   make-synchronized@0.8.0: {}
 
-  markdown-it@15.1.1:
+  markdown-it@15.2.1:
     dependencies:
       argparse: 3.0.4
       entities: 8.1.0
